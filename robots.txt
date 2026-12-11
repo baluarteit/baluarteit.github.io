@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baluarteit.github.io/sitemap.xml

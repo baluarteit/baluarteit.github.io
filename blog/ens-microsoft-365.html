@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ENS y Microsoft 365: qué medidas puedes comprobar y cómo | Baluarte IT</title>
+<meta name="description" content="Qué medidas del Esquema Nacional de Seguridad dependen de la configuración de Microsoft 365, qué cubre la certificación ENS de Microsoft y qué te toca a ti. Tabla de medidas y comprobaciones en Entra ID, Exchange, Intune y SharePoint.">
+<link rel="canonical" href="https://baluarteit.github.io/blog/ens-microsoft-365.html">
+<meta property="og:title" content="ENS y Microsoft 365: qué medidas puedes comprobar y cómo"><meta property="og:description" content="Qué medidas del Esquema Nacional de Seguridad dependen de la configuración de Microsoft 365, qué cubre la certificación ENS de Microsoft y qué te toca a ti. Tabla de medidas y comprobaciones en Entra ID, Exchange, Intune y SharePoint."><meta property="og:type" content="article"><meta property="og:url" content="https://baluarteit.github.io/blog/ens-microsoft-365.html"><meta property="og:image" content="https://baluarteit.github.io/img/portada.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ENS y Microsoft 365: qué medidas puedes comprobar y cómo", "description": "Qué medidas del Esquema Nacional de Seguridad dependen de la configuración de Microsoft 365, qué cubre la certificación ENS de Microsoft y qué te toca a ti. Tabla de medidas y comprobaciones en Entra ID, Exchange, Intune y SharePoint.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "es-ES", "author": {"@type": "Organization", "name": "Baluarte IT"}, "publisher": {"@type": "Organization", "name": "Baluarte IT"}, "mainEntityOfPage": "https://baluarteit.github.io/blog/ens-microsoft-365.html"}</script>
+</head><body>
+<header><div class="c"><a class="logo" href="../index.html">Baluarte<span>IT</span></a><nav><a href="index.html">Artículos</a><a href="../index.html#incluye">El kit</a><a class="bt" href="../index.html#precios">Comprar</a></nav></div></header>
+<section><div class="c art">
+<p class="miga"><a href="../index.html">Inicio</a> › <a href="index.html">Artículos</a></p>
+<h1>ENS y Microsoft 365: qué medidas puedes comprobar y cómo</h1>
+<p class="fecha">Baluarte IT · 11 de diciembre de 2026</p>
+
+<div class="resumen"><p>En 30 segundos</p><ul>
+<li>Microsoft tiene certificados en el ENS sus servicios en la nube, pero <strong>la configuración de tu tenant es responsabilidad tuya</strong>.</li>
+<li>Unas 16 medidas del anexo II se pueden comprobar directamente en Microsoft 365.</li>
+<li>Las medidas organizativas, físicas y de personal no se resuelven con configuración: necesitan documentos y procedimientos.</li>
+</ul></div>
+
+<p>Si tu empresa usa Microsoft 365, buena parte de las medidas técnicas del ENS se juegan en su configuración: quién entra y cómo, qué se comparte fuera, qué se registra y cómo se protege el correo. Este artículo relaciona las medidas del anexo II del <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191">Real Decreto 311/2022</a> con lo que hay que revisar en Microsoft 365.</p>
+
+<h2>"Microsoft ya está certificado en el ENS": sí, pero</h2>
+<p>Microsoft publica su <a href="https://learn.microsoft.com/compliance/regulatory/offering-ens-spain">certificación ENS de categoría Alta</a> para sus servicios en la nube. Eso garantiza la seguridad de la plataforma: sus centros de datos, su infraestructura y su operación. Pero no dice nada de cómo está configurado tu tenant. Si tienes administradores sin verificación en dos pasos, el registro de auditoría desactivado o enlaces abiertos a cualquiera en SharePoint, tu sistema no cumple, aunque la plataforma sí lo haga. Es el modelo de responsabilidad compartida de cualquier servicio en la nube.</p>
+<p>La certificación de Microsoft sí te sirve como evidencia para las medidas que dependen del proveedor, como la protección de servicios en la nube (op.nub.1).</p>
+
+<h2>Medidas que puedes comprobar en Microsoft 365</h2>
+<table>
+<tr><th>Medida del ENS</th><th>Qué revisar en Microsoft 365</th></tr>
+<tr><td><strong>op.acc.6</strong> Autenticación de usuarios de la organización</td><td>Verificación en dos pasos exigida a todos (acceso condicional o valores predeterminados de seguridad), cuentas sin método registrado, autenticación heredada bloqueada, administradores con métodos robustos y si se permiten SMS o llamadas.</td></tr>
+<tr><td><strong>op.acc.1</strong> Identificación</td><td>Cuentas sin uso desde hace meses, invitados que ya no colaboran, cuentas de emergencia y cuentas de administración separadas de las de uso diario.</td></tr>
+<tr><td><strong>op.acc.4</strong> Gestión de derechos de acceso</td><td>Número de administradores globales (entre 2 y 4 es lo recomendado), permisos predeterminados de los usuarios y aplicaciones con permisos elevados.</td></tr>
+<tr><td><strong>op.acc.5</strong> Autenticación de usuarios externos</td><td>Quién puede invitar a externos y si se les exige también verificación en dos pasos.</td></tr>
+<tr><td><strong>op.acc.2</strong> Requisitos de acceso</td><td>Nivel de compartición externa de SharePoint y OneDrive, enlaces "cualquier persona" y recompartición por externos.</td></tr>
+<tr><td><strong>org.4</strong> Proceso de autorización</td><td>Si los usuarios pueden autorizar por su cuenta aplicaciones de terceros.</td></tr>
+<tr><td><strong>op.exp.2</strong> Configuración de seguridad</td><td>Puntuación de seguridad de Microsoft (Secure Score) y sus recomendaciones pendientes.</td></tr>
+<tr><td><strong>op.exp.4</strong> Mantenimiento y actualizaciones</td><td>Equipos con un sistema operativo que ya no recibe actualizaciones (inventario de Intune).</td></tr>
+<tr><td><strong>op.exp.6</strong> Protección frente a código dañino</td><td>Directivas de cumplimiento que exigen antivirus activo.</td></tr>
+<tr><td><strong>op.exp.8</strong> Registro de la actividad</td><td>Registro de auditoría unificado activado y auditoría de buzones.</td></tr>
+<tr><td><strong>op.exp.10</strong> Protección de claves criptográficas</td><td>Secretos y certificados caducados o de duración excesiva en las aplicaciones registradas.</td></tr>
+<tr><td><strong>mp.eq.3</strong> Protección de portátiles</td><td>Cifrado de disco (BitLocker, FileVault) y equipos que no cumplen las directivas.</td></tr>
+<tr><td><strong>mp.eq.4</strong> Otros dispositivos</td><td>Protección de aplicaciones en móviles y acceso desde equipos no gestionados.</td></tr>
+<tr><td><strong>mp.com.3</strong> Integridad y autenticidad</td><td>SPF, DKIM y DMARC en los dominios de correo.</td></tr>
+<tr><td><strong>mp.s.1</strong> Protección del correo</td><td>Reenvío automático al exterior, antimalware, antiphishing, reglas de transporte que saltan filtros y cifrado de mensajes.</td></tr>
+<tr><td><strong>mp.s.3</strong> Protección de la navegación</td><td>Vínculos seguros y datos adjuntos seguros (Defender para Office 365).</td></tr>
+</table>
+<p>Algunas comprobaciones dependen de la licencia: el acceso condicional necesita Entra ID P1, el inventario de equipos necesita Intune y los vínculos seguros necesitan Defender para Office 365. Si no las tienes, no significa que no cumplas, pero tendrás que justificar cómo cubres esas medidas de otra forma.</p>
+
+<h2>Lo que Microsoft 365 no resuelve</h2>
+<p>Más de la mitad de las medidas de categoría Básica no son de configuración:</p>
+<ul>
+<li><strong>Marco organizativo</strong> (org.1 a org.3): política, normativa y procedimientos.</li>
+<li><strong>Planificación</strong> (op.pl): análisis de riesgos, arquitectura y adquisición de componentes.</li>
+<li><strong>Instalaciones</strong> (mp.if): control de acceso físico, energía, incendios.</li>
+<li><strong>Personal</strong> (mp.per): deberes, concienciación y formación.</li>
+<li><strong>Incidentes</strong> (op.exp.7 y op.exp.9): el procedimiento y su registro, aunque Microsoft 365 ayude a detectarlos.</li>
+</ul>
+<p>Ver <a href="documentacion-ens-categoria-basica.html">la documentación del ENS Básica</a>.</p>
+
+<h2>Cómo hacer la comprobación</h2>
+<h3>A mano</h3>
+<p>Se puede revisar cada punto en los centros de administración de Microsoft Entra, Exchange, Intune, SharePoint y Defender. La guía <strong>CCN-STIC 885A</strong> del Centro Criptológico Nacional describe la configuración segura de Office 365 y es una buena referencia técnica, aunque es anterior a muchos cambios recientes de los portales. El inconveniente es el tiempo, y que luego hay que capturar las evidencias una a una para la autoevaluación.</p>
+<h3>Con PowerShell</h3>
+<p>Con Microsoft Graph y Exchange Online PowerShell se puede leer casi todo lo anterior en modo de solo lectura y en unos minutos. Hay herramientas gratuitas en inglés, como ScubaGear (CISA), Maester o Monkey365, muy completas, pero orientadas a otros marcos (CIS, normas de la administración estadounidense), y no traducen los resultados a medidas del ENS.</p>
+<p>Nuestro <a href="https://github.com/baluarteit/comprobacion-ens-m365">script gratuito</a> hace 10 de estas comprobaciones, con el informe en español y la medida del ENS de cada una. El script Pro del kit hace las 35, rellena la hoja de autoevaluación y guarda las evidencias con huella SHA-256.</p>
+
+<h2>Consejos para que sirva de evidencia</h2>
+<ul>
+<li>Ejecuta la comprobación con una cuenta de <strong>solo lectura</strong> (Lector global): demuestras que la revisión no cambia nada.</li>
+<li>Guarda los resultados con <strong>fecha</strong> y, mejor, con una huella que pruebe que no se han modificado.</li>
+<li>Repite la comprobación <strong>cada mes</strong> y compárala con la anterior. Así cubres la "revisión regular" que pide el anexo III y ves si algo empeora.</li>
+</ul>
+
+<div class="cta"><h3>¿Te piden el ENS y usáis Microsoft 365?</h3><p>El <strong>Kit ENS Básica para Microsoft 365</strong> incluye un script de solo lectura con 35 comprobaciones que rellena la autoevaluación por ti, la hoja con las 73 medidas, 8 plantillas (de la política a la declaración de conformidad) y una guía paso a paso.</p><a class="bt" href="../index.html">Ver el kit</a> <a class="bt2" href="https://github.com/baluarteit/comprobacion-ens-m365">Probar el script gratis</a></div>
+<h2>Sigue leyendo</h2><ul><li><a href="ens-empresas-privadas-licitaciones.html">Me piden el ENS en una licitación: qué tiene que hacer una empresa privada</a></li><li><a href="autoevaluacion-ens-categoria-basica.html">Autoevaluación del ENS de categoría Básica: cómo hacerla paso a paso</a></li><li><a href="declaracion-conformidad-ens.html">Declaración de conformidad con el ENS: contenido, distintivo y dónde publicarla</a></li></ul>
+<p class="nota">Este artículo es informativo y no sustituye el asesoramiento jurídico. Las citas legales remiten al texto consolidado del BOE en la fecha indicada.</p>
+</div></section>
+<footer><div class="c"><p><strong>Baluarte IT</strong> · Seguridad práctica para Microsoft 365</p><p><a href="../aviso-legal.html">Aviso legal</a><a href="../privacidad.html">Privacidad</a><a href="../condiciones.html">Condiciones de licencia</a></p><p>Microsoft 365, Entra ID, Intune y Exchange Online son marcas de Microsoft Corporation. Baluarte IT no está afiliado a Microsoft ni al Centro Criptológico Nacional.</p></div></footer>
+</body></html>
