@@ -1,0 +1,71 @@
+:root{--az:#16324a;--az2:#24557a;--ac:#c8862a;--fo:#f5f7fa;--tx:#1d2733;--gr:#5b6775;--bd:#dde3ea}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--tx);line-height:1.6;font-size:17px;background:#fff}
+a{color:var(--az2)}
+.c{max-width:1080px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--bd);background:#fff;position:sticky;top:0;z-index:5}
+header .c{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:20px;color:var(--az);text-decoration:none;letter-spacing:.3px}
+.logo span{color:var(--ac)}
+nav a{margin-left:20px;text-decoration:none;color:var(--gr);font-size:15px}
+nav a.bt{color:#fff}
+.bt{display:inline-block;background:var(--ac);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:8px;border:0}
+.bt:hover{filter:brightness(.95)}
+.bt2{display:inline-block;color:var(--az);text-decoration:none;font-weight:600;padding:11px 20px;border-radius:8px;border:2px solid var(--az)}
+.hero{background:linear-gradient(160deg,var(--az),var(--az2));color:#fff;padding:70px 0 60px}
+.hero .c{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 18px}
+.hero p.sub{font-size:19px;opacity:.93;margin:0 0 26px}
+.hero .bt2{color:#fff;border-color:#fff;margin-left:10px}
+.hero img{width:100%;border-radius:8px;box-shadow:0 18px 40px rgba(0,0,0,.35);background:#fff}
+.chips{margin-top:22px;font-size:14px;opacity:.9}
+.chips span{display:inline-block;margin:0 14px 6px 0}
+section{padding:64px 0}
+section.alt{background:var(--fo)}
+h2{font-size:30px;color:var(--az);margin:0 0 10px;line-height:1.2}
+.lead{color:var(--gr);font-size:18px;margin:0 0 34px;max-width:760px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:10px;padding:24px}
+.card h3{margin:0 0 8px;font-size:19px;color:var(--az)}
+.card p{margin:0;color:var(--gr);font-size:16px}
+.n{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--az);color:#fff;font-weight:700;align-items:center;justify-content:center;margin-bottom:10px}
+ul.ok{list-style:none;padding:0;margin:0}
+ul.ok li{padding:6px 0 6px 28px;position:relative}
+ul.ok li:before{content:"✓";position:absolute;left:0;color:#2f8a4d;font-weight:800}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:16px}
+th,td{border:1px solid var(--bd);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:var(--az);color:#fff;font-weight:600}
+td.si{color:#2f8a4d;font-weight:700;text-align:center}
+td.no{color:#9aa4b0;text-align:center}
+.precios{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px}
+.precio{background:#fff;border:2px solid var(--bd);border-radius:12px;padding:30px;display:flex;flex-direction:column}
+.precio.dest{border-color:var(--ac)}
+.precio h3{margin:0;color:var(--az);font-size:22px}
+.precio .imp{font-size:42px;font-weight:800;color:var(--az);margin:10px 0 0}
+.precio .imp small{font-size:16px;color:var(--gr);font-weight:500}
+.precio .para{color:var(--gr);margin:4px 0 18px}
+.precio ul{flex:1;margin-bottom:22px}
+.precio .bt{text-align:center}
+.nota{font-size:14px;color:var(--gr);margin-top:18px}
+details{background:#fff;border:1px solid var(--bd);border-radius:8px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--az)}
+details p{margin:10px 0 0;color:var(--gr)}
+.aviso{border-left:4px solid var(--ac);background:#fff8ec;padding:16px 20px;border-radius:6px;font-size:16px}
+.gratis{background:var(--az);color:#fff;border-radius:12px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.gratis h2{color:#fff}
+.gratis p{margin:0;opacity:.9}
+footer{background:#0f2234;color:#b9c4cf;padding:36px 0;font-size:14px}
+footer a{color:#dbe4ec;margin-right:18px}
+.legal{max-width:820px}
+.legal h1{color:var(--az);font-size:32px}
+.legal h2{font-size:22px;margin-top:30px}
+.pend{background:#fff3c4;padding:0 4px;border-radius:3px}
+@media(max-width:820px){
+ .hero .bt2{margin:12px 0 0}
+ .hero .c,.g3,.g2,.precios{grid-template-columns:1fr}
+ .hero h1{font-size:30px}
+ nav a:not(.bt){display:none}
+ .gratis{flex-direction:column;align-items:flex-start}
+ table{font-size:14px} th,td{padding:7px}
+}
