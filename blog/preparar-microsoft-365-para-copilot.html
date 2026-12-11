@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Antes de comprar Copilot: lista para preparar Microsoft 365 | Baluarte IT</title>
+<meta name="description" content="Qué revisar en Microsoft 365 antes de activar o ampliar licencias de Copilot: permisos, enlaces, equipos públicos, etiquetas, DLP, retención, auditoría y uso real de las licencias que ya pagas.">
+<link rel="canonical" href="https://baluarteit.github.io/blog/preparar-microsoft-365-para-copilot.html">
+<meta property="og:title" content="Antes de comprar Copilot: lista para preparar Microsoft 365"><meta property="og:description" content="Qué revisar en Microsoft 365 antes de activar o ampliar licencias de Copilot: permisos, enlaces, equipos públicos, etiquetas, DLP, retención, auditoría y uso real de las licencias que ya pagas."><meta property="og:type" content="article"><meta property="og:url" content="https://baluarteit.github.io/blog/preparar-microsoft-365-para-copilot.html"><meta property="og:image" content="https://baluarteit.github.io/ia-copilot/img/portada.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Antes de comprar Copilot: lista para preparar Microsoft 365", "description": "Qué revisar en Microsoft 365 antes de activar o ampliar licencias de Copilot: permisos, enlaces, equipos públicos, etiquetas, DLP, retención, auditoría y uso real de las licencias que ya pagas.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "es-ES", "author": {"@type": "Organization", "name": "Baluarte IT"}, "publisher": {"@type": "Organization", "name": "Baluarte IT"}, "mainEntityOfPage": "https://baluarteit.github.io/blog/preparar-microsoft-365-para-copilot.html"}</script>
+</head><body>
+<header><div class="c"><a class="logo" href="../index.html">Baluarte<span>IT</span></a><nav><a href="index.html">Artículos</a><a href="../ia-copilot/#incluye">Kit IA y Copilot</a><a class="bt" href="../ia-copilot/#precios">Comprar</a></nav></div></header>
+<section><div class="c art">
+<p class="miga"><a href="../index.html">Inicio</a> › <a href="index.html">Artículos</a></p>
+<h1>Antes de comprar Copilot: lista para preparar Microsoft 365</h1>
+<p class="fecha">Baluarte IT · 11 de diciembre de 2026</p>
+
+<div class="resumen"><p>En 30 segundos</p><ul>
+<li>Copilot no necesita una gran preparación técnica para funcionar, pero sí para <strong>no mostrar lo que no debe</strong>.</li>
+<li>Prioridad 1: limpiar lo compartido de más. Prioridad 2: etiquetas y DLP. Prioridad 3: auditoría y retención de las interacciones.</li>
+<li>Antes de comprar más licencias, mira el <strong>uso real</strong> de las que ya tienes: es frecuente pagar licencias que casi no se usan.</li>
+<li>Y no olvides la parte de personas: política de uso, información a la plantilla y formación.</li>
+</ul></div>
+
+<p>Microsoft 365 Copilot cuesta lo suficiente como para que la decisión pase por la dirección. Esta lista sirve para dos cosas: preparar el tenant para que Copilot no se convierta en un buscador de secretos y tener datos para decidir cuántas licencias merece la pena pagar.</p>
+
+<h2>Bloque 1: lo compartido de más</h2>
+<p>Copilot responde con todo lo que cada persona puede abrir. Lo explicamos en detalle en <a href="que-puede-ver-copilot-microsoft-365.html">qué puede ver Copilot</a>. Resumen de lo que hay que revisar:</p>
+<ul>
+<li>Nivel de compartición externa de SharePoint y OneDrive, tipo de enlace por defecto y caducidad de los enlaces "Cualquiera".</li>
+<li>Enlaces "Cualquiera" y "Toda la organización" creados en los últimos meses, con el archivo y quién los creó.</li>
+<li>Carpetas y sitios compartidos con "Todos excepto los usuarios externos".</li>
+<li>Equipos de Teams públicos, equipos sin propietario e invitados inactivos.</li>
+</ul>
+<p>Con al menos una licencia de Copilot, Microsoft incluye funciones de <a href="https://learn.microsoft.com/es-es/sharepoint/sharepoint-advanced-management-features-copilot-license">SharePoint Advanced Management</a> como el informe de enlaces compartidos, las revisiones de acceso o <em>Restricted content discovery</em>, que oculta un sitio a Copilot sin cambiar sus permisos. Es un buen parche para los sitios más sensibles mientras se limpia el resto.</p>
+
+<h2>Bloque 2: protección de la información</h2>
+<h3>Etiquetas de confidencialidad</h3>
+<p>Con etiquetas de Microsoft Purview publicadas, los archivos confidenciales pueden cifrarse y Copilot respeta esas restricciones. Si no tienes ninguna, empieza por un esquema sencillo de tres o cuatro etiquetas (Público, Interno, Confidencial) y etiqueta primero las bibliotecas sensibles.</p>
+<h3>DLP para Copilot</h3>
+<p>Las directivas de prevención de pérdida de datos pueden incluir la ubicación de Microsoft 365 Copilot para impedir que procese archivos con determinadas etiquetas. Revisa que la directiva esté <strong>activada</strong> y no solo en modo de simulación: es un descuido habitual.</p>
+<h3>Retención de las interacciones</h3>
+<p>Las preguntas y respuestas de Copilot se guardan en el buzón del usuario. Decide cuánto tiempo deben conservarse con una directiva de retención: el RGPD pide no guardar datos personales más tiempo del necesario (artículo 5.1.e).</p>
+
+<h2>Bloque 3: auditoría</h2>
+<p>El registro de auditoría de Microsoft Purview anota las interacciones con Copilot. Comprueba que esté activado: sin él no podrás investigar un incidente ni demostrar qué se hizo. Además, es la fuente para detectar los enlaces abiertos y las comparticiones con toda la plantilla del bloque 1.</p>
+
+<h2>Bloque 4: apps y agentes</h2>
+<ul>
+<li>Quién puede autorizar apps de terceros con acceso a datos (lo ideal: solo los administradores, con flujo de solicitud). Más detalle en <a href="ia-en-la-sombra-microsoft-365.html">IA en la sombra</a>.</li>
+<li>Qué agentes de Copilot están disponibles para los usuarios y quién puede crearlos y compartirlos.</li>
+<li>Si la búsqueda web de Copilot está permitida y si eso encaja con tu política.</li>
+</ul>
+
+<h2>Bloque 5: ¿cuántas licencias necesitas de verdad?</h2>
+<p>En el centro de administración de Microsoft 365, el informe de uso de Microsoft 365 Copilot muestra quién lo ha usado en los últimos días y en qué aplicaciones. Cruza las licencias asignadas con la actividad de los últimos 28 días:</p>
+<ul>
+<li>Licencias sin uso: reasígnalas antes de comprar más.</li>
+<li>Uso concentrado en pocas personas: quizá basta con un grupo piloto y Copilot Chat para el resto.</li>
+<li>Uso bajo en general: suele ser falta de formación, no falta de utilidad.</li>
+</ul>
+
+<h2>Bloque 6: las personas</h2>
+<p>La parte técnica no sirve si la plantilla no sabe qué puede hacer. Antes del despliegue:</p>
+<ul>
+<li>Aprueba una <a href="politica-uso-ia-empresa.html">política de uso de IA</a>.</li>
+<li>Informa a la plantilla de qué herramientas se usan y para qué.</li>
+<li>Da una formación básica y regístrala: es también la medida de <a href="formacion-ia-obligatoria-empresas.html">alfabetización en IA del artículo 4</a> del <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=es">Reglamento de IA</a>.</li>
+</ul>
+
+<h2>Por dónde empezar</h2>
+<p>Si solo tienes una tarde: revisa los equipos públicos, las comparticiones con toda la plantilla y quién puede autorizar apps. Son tres comprobaciones rápidas que eliminan la mayor parte del riesgo.</p>
+
+<div class="cta"><h3>¿Vas a usar Copilot o quieres poner orden en la IA?</h3><p>El <strong>kit IA y Copilot sin sustos</strong> revisa 23 puntos de tu Microsoft 365 con un script de solo lectura (lo compartido de más, las apps de IA conectadas, el uso real de Copilot, etiquetas, DLP y auditoría), genera un informe para la dirección e incluye la política de uso de IA, 6 plantillas, la formación en PowerPoint con test y una guía paso a paso.</p><a class="bt" href="../ia-copilot/">Ver el kit</a> <a class="bt2" href="https://github.com/baluarteit/comprobacion-ia-copilot-m365">Probar el script gratis</a></div>
+<h2>Sigue leyendo</h2><ul><li><a href="que-puede-ver-copilot-microsoft-365.html">¿Qué puede ver Copilot? El riesgo de compartir de más en Microsoft 365</a></li><li><a href="formacion-ia-obligatoria-empresas.html">Formación en IA obligatoria: qué pide el artículo 4 del Reglamento de IA a tu empresa</a></li><li><a href="politica-uso-ia-empresa.html">Política de uso de IA en la empresa: qué debe incluir</a></li></ul>
+<p class="nota">Este artículo es informativo y no sustituye el asesoramiento jurídico. Las referencias normativas corresponden a la versión vigente en la fecha indicada; los nombres de los menús de Microsoft cambian con frecuencia.</p>
+</div></section>
+<footer><div class="c"><p><strong>Baluarte IT</strong> · Seguridad práctica para Microsoft 365</p><p><a href="../aviso-legal.html">Aviso legal</a><a href="../privacidad.html">Privacidad</a><a href="../condiciones.html">Condiciones de licencia</a><a href="../index.html">Kit ENS Básica</a><a href="../ia-copilot/">Kit IA y Copilot</a></p><p>Microsoft 365, Copilot, Entra ID, SharePoint, Teams y Purview son marcas de Microsoft Corporation. Baluarte IT no está afiliado a Microsoft.</p></div></footer>
+</body></html>

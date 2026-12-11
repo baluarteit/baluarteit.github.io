@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IA en la sombra: cómo descubrir qué apps de IA leen el correo de tu empresa | Baluarte IT</title>
+<meta name="description" content="Grabadoras de reuniones, asistentes y extensiones que un empleado autorizó con un clic y que leen el correo, el calendario o los archivos. Cómo encontrarlas en Microsoft 365 y cómo evitar que vuelva a pasar.">
+<link rel="canonical" href="https://baluarteit.github.io/blog/ia-en-la-sombra-microsoft-365.html">
+<meta property="og:title" content="IA en la sombra: cómo descubrir qué apps de IA leen el correo de tu empresa"><meta property="og:description" content="Grabadoras de reuniones, asistentes y extensiones que un empleado autorizó con un clic y que leen el correo, el calendario o los archivos. Cómo encontrarlas en Microsoft 365 y cómo evitar que vuelva a pasar."><meta property="og:type" content="article"><meta property="og:url" content="https://baluarteit.github.io/blog/ia-en-la-sombra-microsoft-365.html"><meta property="og:image" content="https://baluarteit.github.io/ia-copilot/img/portada.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "IA en la sombra: cómo descubrir qué apps de IA leen el correo de tu empresa", "description": "Grabadoras de reuniones, asistentes y extensiones que un empleado autorizó con un clic y que leen el correo, el calendario o los archivos. Cómo encontrarlas en Microsoft 365 y cómo evitar que vuelva a pasar.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "es-ES", "author": {"@type": "Organization", "name": "Baluarte IT"}, "publisher": {"@type": "Organization", "name": "Baluarte IT"}, "mainEntityOfPage": "https://baluarteit.github.io/blog/ia-en-la-sombra-microsoft-365.html"}</script>
+</head><body>
+<header><div class="c"><a class="logo" href="../index.html">Baluarte<span>IT</span></a><nav><a href="index.html">Artículos</a><a href="../ia-copilot/#incluye">Kit IA y Copilot</a><a class="bt" href="../ia-copilot/#precios">Comprar</a></nav></div></header>
+<section><div class="c art">
+<p class="miga"><a href="../index.html">Inicio</a> › <a href="index.html">Artículos</a></p>
+<h1>IA en la sombra: cómo descubrir qué apps de IA leen el correo de tu empresa</h1>
+<p class="fecha">Baluarte IT · 11 de diciembre de 2026</p>
+
+<div class="resumen"><p>En 30 segundos</p><ul>
+<li>En Microsoft 365, cualquier empleado puede autorizar por defecto apps de terceros con acceso a su correo, su calendario o sus archivos, con un solo clic.</li>
+<li>Así entran muchas grabadoras de reuniones y asistentes de IA: cada una es un proveedor más que trata datos de la empresa, normalmente sin contrato.</li>
+<li>Se encuentran en Entra ID, en <strong>Aplicaciones empresariales</strong>, revisando los permisos delegados concedidos por usuarios.</li>
+<li>La solución: que solo los administradores autoricen apps y que los empleados puedan <strong>pedir</strong> una app nueva con un flujo de aprobación.</li>
+</ul></div>
+
+<p>"IA en la sombra" es el uso de herramientas de IA que la empresa no ha aprobado. Una parte es invisible (alguien copia un texto en un chatbot desde el móvil), pero otra deja rastro en Microsoft 365: las apps que se conectan con la cuenta de la empresa. Esas son las más peligrosas, porque no leen un texto suelto: leen el buzón entero, todas las reuniones o todos los archivos, y siguen haciéndolo cada día.</p>
+
+<h2>Cómo entra una app de IA en tu tenant</h2>
+<p>El caso típico: un empleado prueba un asistente de reuniones que promete actas automáticas. Al registrarse, le pide "iniciar sesión con Microsoft" y aceptar unos permisos: leer el calendario, unirse a las reuniones, leer el correo. El empleado acepta y, desde ese momento, la app tiene un permiso delegado permanente sobre sus datos, que no caduca aunque deje de usarla.</p>
+<p>Con la configuración por defecto de muchos tenants, Microsoft 365 lo permite sin que intervenga un administrador. Algunas de estas apps, además, se invitan solas a las reuniones de los demás, que también pasan a estar grabadas y transcritas.</p>
+
+<h2>Por qué es un problema</h2>
+<ul>
+<li><strong>RGPD.</strong> La app trata datos personales de clientes, empleados y terceros por cuenta de la empresa. Es un encargado del tratamiento (artículo 28) sin contrato, quizá fuera de la UE y quizá usando los datos para entrenar sus modelos.</li>
+<li><strong>Confidencialidad.</strong> Ofertas, contratos y conversaciones de dirección acaban en servidores de un proveedor que nadie ha evaluado.</li>
+<li><strong>Recomendaciones de la AEPD.</strong> Su <a href="https://www.aepd.es/guias/decalogo-usuarios-asistentes-agentes-ia.pdf">decálogo sobre asistentes y agentes de IA</a> (octubre de 2026) pide conceder solo los permisos necesarios, evitar los "permitir siempre" y, en el trabajo, usar solo los asistentes autorizados por la organización.</li>
+</ul>
+
+<h2>Cómo encontrarlas</h2>
+<h3>1. Apps con permisos concedidos por usuarios</h3>
+<p>En el centro de administración de Microsoft Entra, entra en <strong>Aplicaciones empresariales</strong>, filtra por aplicaciones de terceros y abre los <strong>permisos</strong> de cada una. Fíjate en los permisos delegados concedidos por usuarios sobre <code>Mail.Read</code>, <code>Calendars.Read</code>, <code>Files.Read.All</code>, <code>OnlineMeetings</code> o <code>offline_access</code>, que permite seguir accediendo sin que el usuario esté conectado.</p>
+<h3>2. Apps con permisos de aplicación</h3>
+<p>Más graves todavía: los permisos de aplicación dan acceso a <strong>todos</strong> los buzones o a todos los archivos de la empresa, no solo a los de una persona. Solo un administrador puede concederlos, pero conviene revisar quién lo hizo y por qué.</p>
+<h3>3. Apps de Teams con acceso a chats y reuniones</h3>
+<p>En el centro de administración de Teams, revisa las apps permitidas y las que tienen permisos específicos de recurso para leer los mensajes de los chats o el contenido de las reuniones.</p>
+<h3>4. Cómo identificar las de IA</h3>
+<p>No hay una etiqueta "IA" en Microsoft 365. Hay que mirar el nombre, el editor y los permisos: las grabadoras y transcriptores de reuniones, los asistentes de correo y las extensiones de "escribe por mí" son los casos más comunes. Cuantas más apps haya, más útil es automatizarlo con un script que cruce los permisos con una lista de herramientas de IA conocidas.</p>
+
+<h2>Cómo evitar que vuelva a pasar</h2>
+<table>
+<tr><th>Medida</th><th>Dónde</th></tr>
+<tr><td>No permitir que los usuarios autoricen apps</td><td>Entra ID &gt; Aplicaciones empresariales &gt; Consentimiento y permisos &gt; Configuración del consentimiento del usuario</td></tr>
+<tr><td>Activar el flujo de solicitud de aprobación, para que el empleado pida la app en lugar de rendirse o buscar otra vía</td><td>Entra ID &gt; Aplicaciones empresariales &gt; Configuración del consentimiento del administrador</td></tr>
+<tr><td>Revocar los permisos de las apps no autorizadas</td><td>Permisos de cada aplicación empresarial</td></tr>
+<tr><td>Controlar qué apps de Teams se pueden instalar</td><td>Centro de administración de Teams &gt; Aplicaciones de Teams</td></tr>
+<tr><td>Llevar un inventario de herramientas de IA autorizadas</td><td>Documento interno, revisado cada pocos meses</td></tr>
+</table>
+<p>La parte técnica se cierra en una tarde. La parte organizativa es la que evita que la gente busque atajos: una <a href="politica-uso-ia-empresa.html">política de uso de IA</a> que diga qué herramientas están autorizadas y un procedimiento sencillo para pedir una nueva.</p>
+
+<h2>Antes de revocar nada, avisa</h2>
+<p>Si quitas de golpe una app que media plantilla usa a diario, el problema se mueve a los móviles personales. Comunica qué se va a retirar, por qué y qué alternativa autorizada hay. Si la herramienta es útil, evalúala con el procedimiento de alta: muchas tienen versión empresarial con contrato de encargo y sin entrenamiento con tus datos.</p>
+
+<div class="cta"><h3>¿Vas a usar Copilot o quieres poner orden en la IA?</h3><p>El <strong>kit IA y Copilot sin sustos</strong> revisa 23 puntos de tu Microsoft 365 con un script de solo lectura (lo compartido de más, las apps de IA conectadas, el uso real de Copilot, etiquetas, DLP y auditoría), genera un informe para la dirección e incluye la política de uso de IA, 6 plantillas, la formación en PowerPoint con test y una guía paso a paso.</p><a class="bt" href="../ia-copilot/">Ver el kit</a> <a class="bt2" href="https://github.com/baluarteit/comprobacion-ia-copilot-m365">Probar el script gratis</a></div>
+<h2>Sigue leyendo</h2><ul><li><a href="que-puede-ver-copilot-microsoft-365.html">¿Qué puede ver Copilot? El riesgo de compartir de más en Microsoft 365</a></li><li><a href="formacion-ia-obligatoria-empresas.html">Formación en IA obligatoria: qué pide el artículo 4 del Reglamento de IA a tu empresa</a></li><li><a href="politica-uso-ia-empresa.html">Política de uso de IA en la empresa: qué debe incluir</a></li></ul>
+<p class="nota">Este artículo es informativo y no sustituye el asesoramiento jurídico. Las referencias normativas corresponden a la versión vigente en la fecha indicada; los nombres de los menús de Microsoft cambian con frecuencia.</p>
+</div></section>
+<footer><div class="c"><p><strong>Baluarte IT</strong> · Seguridad práctica para Microsoft 365</p><p><a href="../aviso-legal.html">Aviso legal</a><a href="../privacidad.html">Privacidad</a><a href="../condiciones.html">Condiciones de licencia</a><a href="../index.html">Kit ENS Básica</a><a href="../ia-copilot/">Kit IA y Copilot</a></p><p>Microsoft 365, Copilot, Entra ID, SharePoint, Teams y Purview son marcas de Microsoft Corporation. Baluarte IT no está afiliado a Microsoft.</p></div></footer>
+</body></html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Qué puede ver Copilot? El riesgo de compartir de más en Microsoft 365 | Baluarte IT</title>
+<meta name="description" content="Copilot responde con todo lo que cada empleado puede abrir. Por qué las carpetas compartidas con toda la plantilla, los equipos públicos y los enlaces abiertos son el verdadero riesgo, y cómo detectarlos.">
+<link rel="canonical" href="https://baluarteit.github.io/blog/que-puede-ver-copilot-microsoft-365.html">
+<meta property="og:title" content="¿Qué puede ver Copilot? El riesgo de compartir de más en Microsoft 365"><meta property="og:description" content="Copilot responde con todo lo que cada empleado puede abrir. Por qué las carpetas compartidas con toda la plantilla, los equipos públicos y los enlaces abiertos son el verdadero riesgo, y cómo detectarlos."><meta property="og:type" content="article"><meta property="og:url" content="https://baluarteit.github.io/blog/que-puede-ver-copilot-microsoft-365.html"><meta property="og:image" content="https://baluarteit.github.io/ia-copilot/img/portada.png">
+<link rel="stylesheet" href="../estilo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Qué puede ver Copilot? El riesgo de compartir de más en Microsoft 365", "description": "Copilot responde con todo lo que cada empleado puede abrir. Por qué las carpetas compartidas con toda la plantilla, los equipos públicos y los enlaces abiertos son el verdadero riesgo, y cómo detectarlos.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "es-ES", "author": {"@type": "Organization", "name": "Baluarte IT"}, "publisher": {"@type": "Organization", "name": "Baluarte IT"}, "mainEntityOfPage": "https://baluarteit.github.io/blog/que-puede-ver-copilot-microsoft-365.html"}</script>
+</head><body>
+<header><div class="c"><a class="logo" href="../index.html">Baluarte<span>IT</span></a><nav><a href="index.html">Artículos</a><a href="../ia-copilot/#incluye">Kit IA y Copilot</a><a class="bt" href="../ia-copilot/#precios">Comprar</a></nav></div></header>
+<section><div class="c art">
+<p class="miga"><a href="../index.html">Inicio</a> › <a href="index.html">Artículos</a></p>
+<h1>¿Qué puede ver Copilot? El riesgo de compartir de más en Microsoft 365</h1>
+<p class="fecha">Baluarte IT · 11 de diciembre de 2026</p>
+
+<div class="resumen"><p>En 30 segundos</p><ul>
+<li>Copilot <strong>no se salta los permisos</strong>: solo usa lo que la persona que pregunta ya puede abrir.</li>
+<li>El problema es que en casi todas las empresas mucha gente puede abrir mucho más de lo que cree. Antes nadie lo encontraba; ahora Copilot lo encuentra sin buscarlo.</li>
+<li>Los cuatro focos habituales: contenido compartido con "Todos excepto los usuarios externos", equipos de Teams públicos, enlaces "Cualquiera" y "Toda la organización", e invitados que ya no colaboran.</li>
+<li>Se detectan en pocos minutos con los informes de Microsoft 365 o con un script de solo lectura.</li>
+</ul></div>
+
+<p>La pregunta que más se repite cuando una empresa se plantea Copilot es "¿podrá un empleado preguntarle por las nóminas de sus compañeros?". La respuesta corta es: solo si ya podía abrir ese archivo. La respuesta larga es la que preocupa, porque en la mayoría de los tenants de Microsoft 365 hay documentos sensibles que medio mundo puede abrir sin saberlo.</p>
+
+<h2>Cómo decide Copilot qué información usa</h2>
+<p>Microsoft lo explica en su documentación: Microsoft 365 Copilot solo muestra datos de la organización a los que el usuario tiene, como mínimo, <a href="https://learn.microsoft.com/es-es/copilot/microsoft-365/microsoft-365-copilot-privacy">permiso de lectura</a>. Usa el mismo índice que la búsqueda de Microsoft 365 y respeta los permisos de SharePoint, OneDrive, Teams y Exchange.</p>
+<p>Eso es una buena noticia y, a la vez, el origen del riesgo. Copilot no crea accesos nuevos, pero hace visibles los que ya existían. Una carpeta que alguien compartió con toda la empresa en 2019 seguía ahí, pero nadie la encontraba. Ahora basta con preguntar "resume los últimos documentos sobre salarios" para que aparezca en la respuesta.</p>
+
+<h2>Los cuatro focos de sobrecompartido</h2>
+<h3>1. "Todos excepto los usuarios externos"</h3>
+<p>Es un grupo especial que incluye a todas las cuentas internas. Cuando alguien comparte una carpeta o un sitio con él, cualquier empleado puede abrirlo. Es el foco más peligroso con Copilot porque suele aplicarse a carpetas enteras y nadie lo recuerda. Microsoft incluye un informe específico de este grupo en SharePoint Advanced Management (ver más abajo).</p>
+<h3>2. Equipos de Teams y grupos públicos</h3>
+<p>Un equipo de Teams "público" permite a cualquier empleado unirse y, sobre todo, leer sus archivos. Muchos equipos se crearon públicos por defecto o por comodidad, y algunos guardan contratos, ofertas o datos de clientes. Conviene revisar la lista y pasar a privados los que no deban estar abiertos. Una excepción razonable son las comunidades de toda la empresa de Viva Engage, que están pensadas para eso.</p>
+<h3>3. Enlaces "Cualquiera" y "Toda la organización"</h3>
+<p>Un enlace "Cualquiera" funciona sin iniciar sesión, para quien lo tenga. Un enlace "Toda la organización" lo puede abrir cualquier empleado que lo reciba, y Copilot puede usar ese archivo para quien haya usado el enlace. Dos ajustes de SharePoint reducen el problema: el <strong>tipo de enlace que se propone por defecto</strong> (mejor "Personas específicas") y la <strong>caducidad obligatoria</strong> de los enlaces "Cualquiera".</p>
+<h3>4. Invitados que ya no colaboran</h3>
+<p>Proveedores, clientes o antiguos colaboradores que siguen como invitados en equipos y sitios. No usan Copilot de tu empresa, pero conservan acceso a documentos internos. Es un riesgo de RGPD (artículo 32) que suele aparecer junto con el sobrecompartido.</p>
+
+<h2>Qué herramientas te da Microsoft</h2>
+<p>Si tienes al menos una licencia de Microsoft 365 Copilot, Microsoft incluye varias funciones de <a href="https://learn.microsoft.com/es-es/sharepoint/sharepoint-advanced-management-features-copilot-license">SharePoint Advanced Management</a> sin coste adicional, entre ellas:</p>
+<ul>
+<li>Informes de <strong>enlaces compartidos</strong> y del grupo <strong>"Todos excepto los usuarios externos"</strong>.</li>
+<li>Informes de estado de permisos de sitios, OneDrive y archivos, y <strong>revisiones de acceso</strong> por parte de los propietarios.</li>
+<li><strong>Restricted content discovery</strong>: oculta un sitio a Copilot y a la búsqueda de toda la organización sin cambiar sus permisos.</li>
+<li><strong>Restricted access control</strong>: limita un sitio a los miembros de un grupo concreto.</li>
+</ul>
+<p>Son útiles, pero están repartidas por varios portales y en inglés técnico. Para una primera foto, lo práctico es empezar por la lista de lo que hay que revisar.</p>
+
+<h2>Lista de comprobación antes de activar Copilot</h2>
+<table>
+<tr><th>Qué revisar</th><th>Dónde</th><th>Objetivo</th></tr>
+<tr><td>Nivel de compartición externa</td><td>Centro de administración de SharePoint &gt; Directivas &gt; Uso compartido</td><td>Nada de "Cualquiera" si no hace falta</td></tr>
+<tr><td>Tipo de enlace por defecto</td><td>El mismo apartado</td><td>"Personas específicas"</td></tr>
+<tr><td>Caducidad de enlaces "Cualquiera"</td><td>El mismo apartado</td><td>30 días o menos</td></tr>
+<tr><td>Comparticiones con toda la plantilla</td><td>Registro de auditoría de Purview o informes de SAM</td><td>Ninguna carpeta sensible</td></tr>
+<tr><td>Equipos públicos</td><td>Centro de administración de Teams</td><td>Solo los que deban serlo</td></tr>
+<tr><td>Equipos sin propietario</td><td>Centro de administración de Teams</td><td>Al menos dos propietarios</td></tr>
+<tr><td>Invitados inactivos</td><td>Entra ID &gt; Usuarios &gt; Invitados</td><td>Revisión periódica y baja</td></tr>
+</table>
+<p>Lo más importante no es la configuración, que se cambia en minutos, sino la <strong>limpieza de lo que ya está compartido</strong>. Empieza por las carpetas de Recursos Humanos, Dirección y Finanzas.</p>
+
+<h2>¿Y las etiquetas de confidencialidad?</h2>
+<p>Las etiquetas de Microsoft Purview y las directivas DLP pueden impedir que Copilot procese archivos marcados como confidenciales. Son la segunda capa: útiles, pero solo si alguien etiqueta los archivos. Si no tienes ninguna etiqueta publicada, la limpieza de permisos sigue siendo lo primero. Lo explicamos en la <a href="preparar-microsoft-365-para-copilot.html">lista para preparar Microsoft 365 antes de comprar Copilot</a>.</p>
+
+<div class="cta"><h3>¿Vas a usar Copilot o quieres poner orden en la IA?</h3><p>El <strong>kit IA y Copilot sin sustos</strong> revisa 23 puntos de tu Microsoft 365 con un script de solo lectura (lo compartido de más, las apps de IA conectadas, el uso real de Copilot, etiquetas, DLP y auditoría), genera un informe para la dirección e incluye la política de uso de IA, 6 plantillas, la formación en PowerPoint con test y una guía paso a paso.</p><a class="bt" href="../ia-copilot/">Ver el kit</a> <a class="bt2" href="https://github.com/baluarteit/comprobacion-ia-copilot-m365">Probar el script gratis</a></div>
+<h2>Sigue leyendo</h2><ul><li><a href="formacion-ia-obligatoria-empresas.html">Formación en IA obligatoria: qué pide el artículo 4 del Reglamento de IA a tu empresa</a></li><li><a href="politica-uso-ia-empresa.html">Política de uso de IA en la empresa: qué debe incluir</a></li><li><a href="ia-en-la-sombra-microsoft-365.html">IA en la sombra: cómo descubrir qué apps de IA leen el correo de tu empresa</a></li></ul>
+<p class="nota">Este artículo es informativo y no sustituye el asesoramiento jurídico. Las referencias normativas corresponden a la versión vigente en la fecha indicada; los nombres de los menús de Microsoft cambian con frecuencia.</p>
+</div></section>
+<footer><div class="c"><p><strong>Baluarte IT</strong> · Seguridad práctica para Microsoft 365</p><p><a href="../aviso-legal.html">Aviso legal</a><a href="../privacidad.html">Privacidad</a><a href="../condiciones.html">Condiciones de licencia</a><a href="../index.html">Kit ENS Básica</a><a href="../ia-copilot/">Kit IA y Copilot</a></p><p>Microsoft 365, Copilot, Entra ID, SharePoint, Teams y Purview son marcas de Microsoft Corporation. Baluarte IT no está afiliado a Microsoft.</p></div></footer>
+</body></html>
